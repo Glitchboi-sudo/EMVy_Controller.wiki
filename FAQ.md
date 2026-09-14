@@ -46,7 +46,7 @@ tarjeta firme y cerca; para lecturas exhaustivas usa un lector de contacto.
 
 En el directorio XDG del sistema: `~/.local/share/emvy/projects/<nombre>/` (config en
 `~/.config/emvy/`). **Nunca** se empaquetan en el binario ni se versionan en el repo. Ver
-**[[Variables-y-perfiles|Variables y perfiles]]**.
+**[[Variables y perfiles|Variables-y-perfiles]]**.
 
 ## ¿Cómo contribuyo?
 

@@ -76,7 +76,7 @@ echo 0210302000... | emvy iso -      # desde stdin (alias 'iso')
 
 ### Proyectos y variables
 
-Ver **[[Variables-y-perfiles|Variables y perfiles]]**.
+Ver **[[Variables y perfiles|Variables-y-perfiles]]**.
 
 ```bash
 emvy project new lab --desc "pentest lab"
@@ -91,7 +91,7 @@ emvy var profiles | apply contactless-kiosk   # perfiles preconfigurados
 
 ### PoCs
 
-Ver **[[PoCs-y-Cobros|PoCs y Cobros]]**.
+Ver **[[PoCs y Cobros|PoCs-y-Cobros]]**.
 
 ```bash
 emvy poc templates | new auth --template iso8583-purchase

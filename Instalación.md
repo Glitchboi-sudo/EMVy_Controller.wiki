@@ -107,4 +107,4 @@ uv pip install --python .venv -e '.[dev,tui,gui,nfc,msr,bombercat]'
 - **Intérprete**: usa el Python del venv (`.venv/bin/python`). Ejecutar con el Python del sistema no
   encontrará las dependencias instaladas en el venv.
 
-Siguiente paso: **[[Guía-de-uso|Guía de uso]]**.
+Siguiente paso: **[[Guía de uso|Guía-de-uso]]**.

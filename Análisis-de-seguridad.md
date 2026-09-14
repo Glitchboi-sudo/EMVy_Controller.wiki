@@ -57,7 +57,7 @@ Inventaría el soporte de autenticación offline y sus debilidades:
 - Un `summary()` corto para el dashboard.
 
 En el **Explorador** (TUI/GUI), **Analizar** añade un subárbol de seguridad al árbol TLV; los
-hallazgos también alimentan los PoCs (ver **[[PoCs-y-Cobros|PoCs y Cobros]]**).
+hallazgos también alimentan los PoCs (ver **[[PoCs y Cobros|PoCs-y-Cobros]]**).
 
 ---
 

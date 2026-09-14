@@ -7,11 +7,11 @@ NFC/contactless, banda magnética y BomberCat), con TUI, GUI de escritorio y CLI
 
 ---
 
-> ### ⚠️ Software en BETA
+> ### Software en BETA
 > Funciona y está probado (238 tests + hardware real), pero la API, la CLI y los formatos de datos
 > pueden cambiar entre versiones.
 
-> ### 🔒 Uso responsable
+> ### Uso responsable
 > Solo para pruebas de seguridad **autorizadas** con tarjetas **propias o de laboratorio**. La suite
 > **lee y explora**; los valores de "terminal" son de laboratorio y **no generan transacciones
 > válidas**. No la uses contra tarjetas ajenas ni para fraude.
@@ -66,12 +66,12 @@ cd EMVy_Controller && uv venv .venv && uv pip install --python .venv -e '.[dev,t
 ## Índice de la Wiki
 
 - **[[Instalación]]** — por distro, extras y requisitos de hardware.
-- **[[Guía-de-uso|Guía de uso]]** — CLI, TUI, GUI y flujo de pentest sugerido.
+- **[[Guía de uso|Guía-de-uso]]** — CLI, TUI, GUI y flujo de pentest sugerido.
 - **[[Arquitectura]]** — diseño funcional, capas y el `Transceiver`.
-- **[[Hardware-y-lectores|Hardware y lectores]]** — PC/SC, NFC, banda y BomberCat.
+- **[[Hardware y lectores|Hardware-y-lectores]]** — PC/SC, NFC, banda y BomberCat.
 - **[[BomberCat]]** — firmware, emulación NDEF/EMV y flasheo.
-- **[[Variables-y-perfiles|Variables y perfiles]]** — perfil de terminal EMV y variables libres.
-- **[[Análisis-de-seguridad|Análisis de seguridad]]** — AIP/AUC, CVM y ODA.
-- **[[PoCs-y-Cobros|PoCs y Cobros]]** — framework de PoCs y switch ISO 8583.
+- **[[Variables y perfiles|Variables-y-perfiles]]** — perfil de terminal EMV y variables libres.
+- **[[Análisis de seguridad|Análisis-de-seguridad]]** — AIP/AUC, CVM y ODA.
+- **[[PoCs y Cobros|PoCs-y-Cobros]]** — framework de PoCs y switch ISO 8583.
 - **[[Fuzzing]]** — probar terminales/POS con datos fuera de norma.
 - **[[FAQ]]** — preguntas y problemas frecuentes.
